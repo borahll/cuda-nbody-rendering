@@ -1,0 +1,87 @@
+# Build directories
+build/
+cmake-build-*/
+bin/
+lib/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+CMakeUserPresets.json
+compile_commands.json
+install_manifest.txt
+Testing/
+_deps/
+
+# Compiled object files
+*.o
+*.obj
+
+# Compiled libraries
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CUDA generated files
+*.ptx
+*.cubin
+*.fatbin
+
+# Debugging files
+*.pdb
+*.dSYM/
+*.core
+core.*
+
+# Profiling files
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.nvprof
+*.profraw
+*.profdata
+gmon.out
+
+# Simulation outputs
+output/
+results/
+snapshots/
+logs/
+*.log
+
+# Python cache and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+.cache/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local environment variables
+.env
+.env.local

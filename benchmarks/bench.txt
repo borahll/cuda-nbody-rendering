@@ -1,0 +1,96 @@
+========================================
+Sequential CPU N-Body Benchmark
+========================================
+Timestep:       0.001
+Softening:      0.001
+Warmup steps:   3
+Precision:      64 bits
+
+----------------------------------------
+Bodies:              100
+Steps:               1000
+----------------------------------------
+Initialization:      0.068141 ms
+Force:               0.056021 ms
+Kick (combined):     0.000414 ms
+Drift:               0.000237 ms
+Average timestep:    0.064008 ms
+Total simulation:    64.007877 ms
+Force percentage:    98.852742 %
+Interactions/s:      176.719899 M
+Timesteps/s:         15623.077141
+
+----------------------------------------
+Bodies:              500
+Steps:               200
+----------------------------------------
+Initialization:      1.486460 ms
+Force:               1.371840 ms
+Kick (combined):     0.001768 ms
+Drift:               0.000947 ms
+Average timestep:    1.411868 ms
+Total simulation:    282.373518 ms
+Force percentage:    99.802466 %
+Interactions/s:      181.872479 M
+Timesteps/s:         708.281716
+
+----------------------------------------
+Bodies:              1000
+Steps:               100
+----------------------------------------
+Initialization:      5.763040 ms
+Force:               5.464380 ms
+Kick (combined):     0.003663 ms
+Drift:               0.001551 ms
+Average timestep:    5.596123 ms
+Total simulation:    559.612263 ms
+Force percentage:    99.904671 %
+Interactions/s:      182.820372 M
+Timesteps/s:         178.695155
+
+----------------------------------------
+Bodies:              2000
+Steps:               50
+----------------------------------------
+Initialization:      24.203038 ms
+Force:               21.771079 ms
+Kick (combined):     0.008353 ms
+Drift:               0.003234 ms
+Average timestep:    22.249941 ms
+Total simulation:    1112.497054 ms
+Force percentage:    99.946808 %
+Interactions/s:      183.638122 M
+Timesteps/s:         44.943939
+
+----------------------------------------
+Bodies:              5000
+Steps:               20
+----------------------------------------
+Initialization:      141.195423 ms
+Force:               136.178472 ms
+Kick (combined):     0.021442 ms
+Drift:               0.008498 ms
+Average timestep:    137.084113 ms
+Total simulation:    2741.682267 ms
+Force percentage:    99.978019 %
+Interactions/s:      183.545899 M
+Timesteps/s:         7.294791
+
+----------------------------------------
+Bodies:              10000
+Steps:               10
+----------------------------------------
+Initialization:      570.445663 ms
+Force:               565.905755 ms
+Kick (combined):     0.046665 ms
+Drift:               0.016757 ms
+Average timestep:    556.661484 ms
+Total simulation:    5566.614842 ms
+Force percentage:    99.988794 %
+Interactions/s:      176.690198 M
+Timesteps/s:         1.796424
+
+========================================
+Benchmark completed.
+Total benchmark runtime: 26.563112 s
+========================================
