@@ -10,3 +10,20 @@ add_nbody_test(test_force)
 add_nbody_test(test_integrator)
 add_nbody_test(test_diagnostics)
 add_nbody_test(test_simulator)
+
+
+
+if(NBODY_CUDA_AVAILABLE)
+    add_executable(test_cuda_buffer
+        test_cuda_buffer.cu
+    )
+
+    target_link_libraries(test_cuda_buffer PRIVATE
+        nbody_cuda
+    )
+
+    add_test(
+        NAME test_cuda_buffer
+        COMMAND test_cuda_buffer
+    )
+endif()

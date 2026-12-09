@@ -43,6 +43,32 @@ add_executable(nbody apps/main.cpp)
 target_link_libraries(nbody PRIVATE nbody_cpu)
 
 
+option(NBODY_ENABLE_CUDA "Enable CUDA backend" ON)
+
+set(NBODY_CUDA_AVAILABLE OFF)
+
+if(NBODY_ENABLE_CUDA)
+    include(CheckLanguage)
+    check_language(CUDA)
+
+    if(CMAKE_CUDA_COMPILER)
+        enable_language(CUDA)
+
+        set(CMAKE_CUDA_STANDARD 20)
+        set(CMAKE_CUDA_STANDARD_REQUIRED ON)
+        set(CMAKE_CUDA_EXTENSIONS OFF)
+
+        find_package(CUDAToolkit REQUIRED)
+
+        set(NBODY_CUDA_AVAILABLE ON)
+
+        add_subdirectory(src/cuda)
+    else()
+        message(WARNING "CUDA unavailable. Building CPU only.")
+    endif()
+endif()
+
+
 include(CTest)
 
 if(BUILD_TESTING)
