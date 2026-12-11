@@ -26,4 +26,16 @@ if(NBODY_CUDA_AVAILABLE)
         NAME test_cuda_buffer
         COMMAND test_cuda_buffer
     )
+    add_executable(test_cuda_particles
+        test_cuda_particles.cu
+    )
+
+    target_link_libraries(test_cuda_particles PRIVATE
+        nbody_cuda
+    )
+
+    add_test(
+        NAME test_cuda_particles
+        COMMAND test_cuda_particles
+    )
 endif()

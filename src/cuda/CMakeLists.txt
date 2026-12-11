@@ -1,9 +1,11 @@
-add_library(nbody_cuda INTERFACE)
+add_library(nbody_cuda STATIC
+    device_particles.cu
+)
 
-target_include_directories(nbody_cuda INTERFACE
+target_include_directories(nbody_cuda PUBLIC
     ${PROJECT_SOURCE_DIR}/include
 )
 
-target_link_libraries(nbody_cuda INTERFACE
+target_link_libraries(nbody_cuda PUBLIC
     CUDA::cudart
 )

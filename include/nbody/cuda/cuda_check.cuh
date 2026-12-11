@@ -5,7 +5,7 @@
 
 namespace nbody::cuda
 {
-    void check(cudaError_t cudaErr, const char *expression, const char *file, int line)
+    inline void check(cudaError_t cudaErr, const char *expression, const char *file, int line)
     {
         if (cudaErr != cudaSuccess)
         {
