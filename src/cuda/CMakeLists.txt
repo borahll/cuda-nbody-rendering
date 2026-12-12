@@ -1,5 +1,6 @@
 add_library(nbody_cuda STATIC
     device_particles.cu
+    force.cu
 )
 
 target_include_directories(nbody_cuda PUBLIC
