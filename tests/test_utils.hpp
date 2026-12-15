@@ -3,7 +3,7 @@
 #include <cmath>
 #include <stdexcept>
 #include <string>
-
+#include <format>
 #include "nbody/types.hpp"
 
 inline void require(bool condition, const char *message)
@@ -19,10 +19,19 @@ inline void require_near(
     nbody::Real expected,
     nbody::Real tolerance = 1e-10)
 {
-    if (!(std::abs(actual - expected) <= tolerance))
+    const auto error = std::abs(actual - expected);
+
+    if (!(error <= tolerance))
     {
         throw std::runtime_error(
-            "Expected: " + std::to_string(expected) +
-            ", Actual: " + std::to_string(actual));
+            std::format(
+                "\nExpected:  {:.17g}"
+                "\nActual:    {:.17g}"
+                "\nError:     {:.17e}"
+                "\nTolerance: {:.17e}",
+                expected,
+                actual,
+                error,
+                tolerance));
     }
 }
