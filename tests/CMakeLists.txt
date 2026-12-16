@@ -64,4 +64,17 @@ if(NBODY_CUDA_AVAILABLE)
         NAME test_cuda_integrator
         COMMAND test_cuda_integrator
     )
+    add_executable(test_cuda_simulator
+        test_cuda_simulator.cu
+    )
+
+    target_link_libraries(test_cuda_simulator PRIVATE
+        nbody_cpu
+        nbody_cuda
+    )
+
+    add_test(
+        NAME test_cuda_simulator
+        COMMAND test_cuda_simulator
+    )
 endif()
